@@ -73,3 +73,13 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+android/keystore/
+*.jks
+*.p12
+*.pem
+*signing.properties
+.env*
+.local/
+__pycache__/
+*.log

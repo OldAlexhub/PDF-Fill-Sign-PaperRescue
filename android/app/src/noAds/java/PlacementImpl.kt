@@ -1,0 +1,2 @@
+package com.oldalexhub.paperrescuefill
+class PlacementImpl: Placement

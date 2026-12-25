@@ -1,0 +1,3 @@
+Fill PDF fields, scan a page, draw a signature and review a new copy. Reuse blank layouts with optional local profiles.
+
+عبّئ حقول PDF وامسح الصفحات وارسم توقيعك وراجع النسخة الجديدة. أعد استخدام القوالب الفارغة مع ملفات محلية اختيارية.

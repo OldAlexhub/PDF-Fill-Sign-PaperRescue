@@ -1,0 +1,50 @@
+{
+  "underline": {
+    "pages": 5,
+    "labels": 34,
+    "proposed": 35,
+    "matches": 34,
+    "correctLabels": 34,
+    "high": 27,
+    "highMatches": 26,
+    "abstentions": 28,
+    "suggested": 6,
+    "suggestionErrors": 0
+  },
+  "columns": {
+    "pages": 5,
+    "labels": 35,
+    "proposed": 35,
+    "matches": 35,
+    "correctLabels": 35,
+    "high": 29,
+    "highMatches": 29,
+    "abstentions": 22,
+    "suggested": 13,
+    "suggestionErrors": 0
+  },
+  "boxes": {
+    "pages": 5,
+    "labels": 36,
+    "proposed": 36,
+    "matches": 36,
+    "correctLabels": 36,
+    "high": 28,
+    "highMatches": 28,
+    "abstentions": 27,
+    "suggested": 9,
+    "suggestionErrors": 0
+  },
+  "noisy": {
+    "pages": 5,
+    "labels": 34,
+    "proposed": 34,
+    "matches": 34,
+    "correctLabels": 34,
+    "high": 23,
+    "highMatches": 23,
+    "abstentions": 26,
+    "suggested": 8,
+    "suggestionErrors": 0
+  }
+}

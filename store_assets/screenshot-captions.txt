@@ -1,0 +1,8 @@
+01 Open a PDF or start a scan | افتح مستندًا أو ابدأ المسح
+02 Tap the page to fill and sign | اضغط للتعبئة والتوقيع
+03 Keep reusable details by role | نظّم بياناتك حسب الدور
+04 Start from a blank template | ابدأ بقالب فارغ
+05 Choose your language and privacy settings | اختر اللغة والخصوصية
+06 Check automatic page correction | راجع تصحيح الصفحة التلقائي
+07 Check the form before export | راجع النموذج قبل التصدير
+08 Preview the actual PDF | عاين ملف PDF الناتج

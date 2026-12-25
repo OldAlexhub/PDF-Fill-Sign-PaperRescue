@@ -1,0 +1,118 @@
+[
+  {
+    "mode": "gestural",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "gestural",
+    "rotation": 1,
+    "edge": "BOTTOM",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "gestural",
+    "rotation": 3,
+    "edge": "BOTTOM",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "gestural",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Fields 9",
+      "Find fields",
+      "Template",
+      "Search",
+      "Organize"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "gestural",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Choose export options"
+    ],
+    "minimumGapPx": 42
+  },
+  {
+    "mode": "threebutton",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "threebutton",
+    "rotation": 1,
+    "edge": "RIGHT",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "threebutton",
+    "rotation": 3,
+    "edge": "LEFT",
+    "controls": [
+      "Home",
+      "Library",
+      "Tools",
+      "Profiles"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "threebutton",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Fields 9",
+      "Find fields",
+      "Template",
+      "Search",
+      "Organize"
+    ],
+    "minimumGapPx": 16
+  },
+  {
+    "mode": "threebutton",
+    "rotation": 0,
+    "edge": "BOTTOM",
+    "controls": [
+      "Choose export options"
+    ],
+    "minimumGapPx": 42
+  }
+]
